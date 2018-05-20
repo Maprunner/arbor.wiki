@@ -4,7 +4,7 @@
 
 2) Create xml or csv file
 
-3) Check code to see it does what is needed fro your file format, especially for CSV.
+3) Check code to see it does what is needed for your file format, especially for CSV.
 
 4) localhost/arbor/api/import/xxx/file_prefix
 
